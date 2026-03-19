@@ -1,0 +1,5 @@
+{
+  "name": "Auth Flow & Cypress Demo",
+  "description": "A React application featuring a frontend-only authentication flow using localStorage and Cypress E2E testing.",
+  "requestFramePermissions": []
+}
